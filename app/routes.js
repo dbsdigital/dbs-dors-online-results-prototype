@@ -29,7 +29,7 @@ const signInText = require("./cms/one_login/sign-in.json");
 const signInVerify = require("./cms/one_login/sign-in-verify.json");
 const signInOtpText = require("./cms/one_login/sign-in-otp.json");
 
-router.get("*", (req, res, next) => {
+router.get("/{*path}", (req, res, next) => {
   res.locals.language = req.query?.lang || "en";
   next();
 });
